@@ -1,34 +1,34 @@
 # Quality Command Center
 
-> One place to see quality, risk, and release readiness.
+<p align="center">
+  <img src="https://img.shields.io/badge/product-command%20center-blue" alt="Product">
+  <img src="https://img.shields.io/badge/status-live%20demo-brightgreen" alt="Demo">
+  <img src="https://img.shields.io/badge/license-MIT-blue" alt="License">
+</p>
 
-![Command Center](https://img.shields.io/badge/product-command%20center-blue)
-![Status](https://img.shields.io/badge/status-live%20demo-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-blue)
+<p align="center">
+  <strong>One place to see quality, risk, and release readiness.</strong>
+</p>
 
-**Quality Command Center** is a unified view that brings quality score, open risks, coverage intelligence, and release recommendation into a single command surface.
+---
+
+Quality Command Center is a unified view that brings quality score, open risks, coverage intelligence, and release recommendation into a single command surface.
 
 Built so QA Leads and Engineering Managers can stop hunting across tools and start acting on a clear signal.
 
----
+![Dashboard](screenshots/dashboard-professional.jpg)
 
-## Screenshots
+## Why It Exists
 
-![Professional Dashboard](screenshots/dashboard-professional.jpg)
+Quality data usually lives in five different places. Command Center exists to put the signal that actually matters in one place so decisions can be made faster and with less noise.
 
----
-
-## What you get
+## What You Get
 
 - Overall quality score at a glance
 - Active risks and blockers
 - Coverage by module with risk overlay
 - Release status (GO / Conditional / No-Go)
 - Clear next actions
-
-## Why it exists
-
-Quality data usually lives in five different places. Command Center exists to put the signal that actually matters in one place so decisions can be made faster and with less noise.
 
 ## Key Sections
 
@@ -40,7 +40,11 @@ Quality data usually lives in five different places. Command Center exists to pu
 
 ## Live Demo
 
-Open `index.html` — no installation required.
+```bash
+open index.html
+```
+
+No installation required.
 
 ## Example Insight
 
@@ -48,7 +52,7 @@ Quality Score 84 · 2 high risks open · Coverage 78% · Release: Conditional.
 
 Next action: prioritize automation on the Reporting module (high risk + low coverage).
 
-## Who it's for
+## Who It's For
 
 - QA Leads who need a single source of truth
 - Engineering Managers who want quality visibility without reading long reports
@@ -61,6 +65,10 @@ Next action: prioritize automation on the Reporting module (high risk + low cove
 - Historical trends
 - Slack / Teams alerts
 - Multi-product support
+
+## License
+
+MIT
 
 ---
 
