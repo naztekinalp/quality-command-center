@@ -1,0 +1,4 @@
+[
+  { "id": "R-101", "title": "Payment retry idempotency", "level": "High", "module": "Payments", "mitigated": false },
+  { "id": "R-102", "title": "Mobile layout shift", "level": "Medium", "module": "Checkout", "mitigated": true }
+]
