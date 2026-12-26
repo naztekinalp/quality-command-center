@@ -1,0 +1,12 @@
+{
+  "name": "quality-command-center",
+  "version": "1.0.0",
+  "description": "Unified Quality Command Center for score, risks, coverage, and release decisions",
+  "scripts": {
+    "build": "tsc",
+    "demo": "open index.html"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
