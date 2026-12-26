@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0f172a"/>
+  <text x="40" y="50" fill="#e2e8f0" font-size="24" font-family="system-ui">Quality Command Center</text>
+  <rect x="40" y="100" width="340" height="280" rx="8" fill="#1e293b"/>
+  <text x="60" y="140" fill="#e2e8f0" font-size="18" font-family="system-ui">Quality Score: 91</text>
+  <text x="60" y="180" fill="#22c55e" font-size="16" font-family="system-ui">Status: GO</text>
+  <text x="60" y="220" fill="#94a3b8" font-size="14" font-family="system-ui">Open High Risks: 0</text>
+  <text x="60" y="260" fill="#94a3b8" font-size="14" font-family="system-ui">Coverage: 86%</text>
+  <rect x="420" y="100" width="340" height="280" rx="8" fill="#1e293b"/>
+  <text x="440" y="140" fill="#e2e8f0" font-size="16" font-family="system-ui">Next Actions</text>
+  <text x="440" y="180" fill="#94a3b8" font-size="14" font-family="system-ui">• Ship with confidence</text>
+  <text x="440" y="210" fill="#94a3b8" font-size="14" font-family="system-ui">• Monitor payments</text>
+</svg>
