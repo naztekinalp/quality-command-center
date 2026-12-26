@@ -12,9 +12,9 @@
 
 ## Screenshots
 
-![Overview](screenshots/overview.svg)
+![Professional Dashboard](screenshots/dashboard-professional.jpg)
 
-![Dashboard](screenshots/dashboard.svg)
+![Overview](screenshots/overview.svg)
 
 ---
 
@@ -40,7 +40,7 @@ Quality information is usually scattered across tools. Command Center puts the s
 
 ## Live Demo
 
-Open `index.html` — no installation needed.
+Open  — no installation needed.
 
 ## Example Insights
 
