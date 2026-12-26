@@ -4,10 +4,15 @@
 
 ![Command Center](https://img.shields.io/badge/product-command%20center-blue)
 ![Status](https://img.shields.io/badge/status-live%20demo-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 **Quality Command Center** is a unified product that brings together quality score, risks, coverage intelligence, and release decisions into a single command view.
 
 ---
+
+## Screenshots
+
+![Overview](screenshots/overview.svg)
 
 ![Dashboard](screenshots/dashboard.svg)
 
@@ -36,6 +41,17 @@ Quality information is usually scattered across tools. Command Center puts the s
 ## Live Demo
 
 Open `index.html` — no installation needed.
+
+## Example Insights
+
+| Metric          | Value | Status     |
+|-----------------|-------|------------|
+| Quality Score   | 84    | Healthy    |
+| Open High Risks | 2     | Attention  |
+| Coverage        | 78%   | Improve    |
+| Release         | Conditional | Review |
+
+**Next Action:** Prioritize automation on the Reporting module (high risk + low coverage).
 
 ## Roadmap
 

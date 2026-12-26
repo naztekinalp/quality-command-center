@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+  <rect width="1200" height="650" fill="#0f172a"/>
+  <rect x="30" y="30" width="1140" height="590" rx="16" fill="#1e293b"/>
+  <text x="60" y="80" font-family="system-ui" font-size="26" font-weight="700" fill="#f8fafc">Quality Command Center</text>
+  <rect x="60" y="120" width="250" height="120" rx="10" fill="#334155"/>
+  <text x="80" y="160" font-family="system-ui" font-size="14" fill="#94a3b8">QUALITY SCORE</text>
+  <text x="80" y="210" font-family="system-ui" font-size="48" font-weight="700" fill="#3b82f6">84</text>
+  <rect x="330" y="120" width="250" height="120" rx="10" fill="#334155"/>
+  <text x="350" y="160" font-family="system-ui" font-size="14" fill="#94a3b8">ACTIVE RISKS</text>
+  <text x="350" y="210" font-family="system-ui" font-size="48" font-weight="700" fill="#f97316">3</text>
+  <rect x="600" y="120" width="250" height="120" rx="10" fill="#334155"/>
+  <text x="620" y="160" font-family="system-ui" font-size="14" fill="#94a3b8">COVERAGE</text>
+  <text x="620" y="210" font-family="system-ui" font-size="48" font-weight="700" fill="#22c55e">78%</text>
+  <text x="60" y="300" font-family="system-ui" font-size="18" fill="#f8fafc">Next Actions</text>
+  <text x="60" y="340" font-family="system-ui" font-size="15" fill="#cbd5e1">• Address 2 high risks in Payments</text>
+  <text x="60" y="370" font-family="system-ui" font-size="15" fill="#cbd5e1">• Increase coverage on Reporting module</text>
+</svg>
