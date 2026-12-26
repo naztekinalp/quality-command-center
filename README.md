@@ -1,12 +1,14 @@
 # Quality Command Center
 
-> One place to see, understand, and act on quality.
+> One place to see quality, risk, and release readiness.
 
 ![Command Center](https://img.shields.io/badge/product-command%20center-blue)
 ![Status](https://img.shields.io/badge/status-live%20demo-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-**Quality Command Center** is a unified product that brings together quality score, risks, coverage intelligence, and release decisions into a single command view.
+**Quality Command Center** is a unified view that brings quality score, open risks, coverage intelligence, and release recommendation into a single command surface.
+
+Built so QA Leads and Engineering Managers can stop hunting across tools and start acting on a clear signal.
 
 ---
 
@@ -14,60 +16,53 @@
 
 ![Professional Dashboard](screenshots/dashboard-professional.jpg)
 
-![Overview](screenshots/overview.svg)
-
 ---
 
 ## What you get
 
-- Real-time Quality Score
+- Overall quality score at a glance
 - Active risks and blockers
-- Coverage intelligence by module
-- Release status
+- Coverage by module with risk overlay
+- Release status (GO / Conditional / No-Go)
 - Clear next actions
 
 ## Why it exists
 
-Quality information is usually scattered across tools. Command Center puts the signal in one place so QA Leads and Engineering Managers can make faster, better decisions.
+Quality data usually lives in five different places. Command Center exists to put the signal that actually matters in one place so decisions can be made faster and with less noise.
 
 ## Key Sections
 
-- **Overview** — Overall health
-- **Risks** — What can hurt the release
-- **Coverage** — Where testing is weak
-- **Release** — Go / No-Go recommendation
-- **Actions** — What to do next
+- **Overview** — overall health
+- **Risks** — what can hurt the release
+- **Coverage** — where testing is weakest relative to risk
+- **Release** — current recommendation
+- **Actions** — what to do next
 
 ## Live Demo
 
-Open  — no installation needed.
+Open `index.html` — no installation required.
 
-## Example Insights
+## Example Insight
 
-| Metric          | Value | Status     |
-|-----------------|-------|------------|
-| Quality Score   | 84    | Healthy    |
-| Open High Risks | 2     | Attention  |
-| Coverage        | 78%   | Improve    |
-| Release         | Conditional | Review |
+Quality Score 84 · 2 high risks open · Coverage 78% · Release: Conditional.
 
-**Next Action:** Prioritize automation on the Reporting module (high risk + low coverage).
-
-## Roadmap
-
-- [ ] Live data connectors (Playwright, CI, Jira)
-- [ ] AI Copilot integration
-- [ ] Team & multi-product support
-- [ ] Slack / Teams alerts
-- [ ] Historical trends
-- [ ] Custom scoring models
+Next action: prioritize automation on the Reporting module (high risk + low coverage).
 
 ## Who it's for
 
 - QA Leads who need a single source of truth
-- Engineering Managers who want quality visibility
+- Engineering Managers who want quality visibility without reading long reports
 - Teams building a modern quality operating system
+
+## Roadmap
+
+- Live data connectors (Playwright, CI, Jira)
+- AI Copilot integration
+- Historical trends
+- Slack / Teams alerts
+- Multi-product support
 
 ---
 
-**Built by Naz Tekinalp** — The command center for modern quality engineering.
+**Naz Tekinalp**  
+QA Lead & Project Manager — making quality visible and actionable.
