@@ -9,13 +9,16 @@
 
 ---
 
+![Dashboard](screenshots/dashboard.svg)
+
+---
+
 ## What you get
 
 - Real-time Quality Score
 - Active risks and blockers
 - Coverage intelligence by module
-- Release Gate status
-- AI-powered insights (coming)
+- Release status
 - Clear next actions
 
 ## Why it exists
@@ -36,7 +39,7 @@ Open `index.html` — no installation needed.
 
 ## Roadmap
 
-- [ ] Live data connectors (Cypress, CI, Jira)
+- [ ] Live data connectors (Playwright, CI, Jira)
 - [ ] AI Copilot integration
 - [ ] Team & multi-product support
 - [ ] Slack / Teams alerts
