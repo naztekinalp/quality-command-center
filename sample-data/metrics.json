@@ -1,0 +1,12 @@
+{
+  "qualityScore": 89,
+  "criticalBugs": 0,
+  "openRisks": 4,
+  "coverage": 84,
+  "releaseGate": "GO",
+  "modules": [
+    { "name": "Payments", "coverage": 71, "risk": "High" },
+    { "name": "Auth", "coverage": 93, "risk": "Medium" },
+    { "name": "Reporting", "coverage": 62, "risk": "High" }
+  ]
+}
